@@ -1,0 +1,27 @@
+[
+    {
+        "timestap": "2026-02-22 | 14-15-01",
+        "username": "owen123",
+        "tipo_evento": "INTENTO_ACCEDER"
+    },
+    {
+        "timestap": "2026-02-22 | 14-15-10",
+        "username": "owen123",
+        "tipo_evento": "ACCESO_EXITOSO"
+    },
+    {
+        "timestap": "2026-02-22 | 14-18-08",
+        "username": "owen123",
+        "tipo_evento": "ACCESO_EXITOSO"
+    },
+    {
+        "timestap": "2026-02-23 | 23-03-53",
+        "username": null,
+        "tipo_evento": "CUENTA_INEXISTENTE"
+    },
+    {
+        "timestap" : "2026-02-23 | 21-02-32",
+        "username" : "owen123",
+        "tipo_evento" : "CUENTA_BLOQUEADA"
+    }
+]
